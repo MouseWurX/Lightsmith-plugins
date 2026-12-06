@@ -9,8 +9,15 @@ installs a plugin only after every file matches the size and SHA-256 listed for 
 | Adventure | 1.0.0 | A tabletop role-playing game with the assistant as game master |
 | Journey | 1.0.0 | A tile-map role-playing game (save, trophies and land preview in Lightsmith for now) |
 | Star Citizen co-pilot | 0.1.0 | Early preview: cockpit callouts from recorded telemetry sessions |
+| Email automations | 1.0.0 | Ready-made routines: inbox brief, sender alerts, bills log, requests to to-dos |
+| Calendar automations | 1.0.0 | Ready-made routines: today's agenda, the week ahead, meeting prep |
+| Office automations | 1.0.0 | Ready-made routines: Word to PDF, document summaries, weekly spreadsheet report |
+| File automations | 1.0.0 | Ready-made routines: weekly tidy, new-file log, new-file note |
+| Web automations | 1.0.0 | Ready-made routines: price watch, daily news brief, page change log |
 
-Plugins carry data and settings, not code: each page file names a view that Lightsmith draws itself.
+Plugins carry data and settings, not code: each page file names a view that Lightsmith draws itself. The
+automation plugins carry routines in Lightsmith's routine format; adding one puts it in Routines switched off until you
+approve it.
 
 ## Changing a plugin
 
