@@ -9,6 +9,7 @@ installs a plugin only after every file matches the size and SHA-256 listed for 
 | Adventure | 1.0.0 | A tabletop role-playing game with the assistant as game master |
 | Journey | 1.0.0 | A tile-map role-playing game (save, trophies and land preview in Lightsmith for now) |
 | TACCO for Star Citizen | 0.3.0 | Preview: cockpit callouts from the running game's telemetry, with recording and replay |
+| Everyday | 1.0.0 | Today card, focus timer, spending sheet with CSV export, and a weekly digest |
 
 Plugins carry data and settings, not code: each page file names a view that Lightsmith draws itself.
 
