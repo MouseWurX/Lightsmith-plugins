@@ -1,12 +1,15 @@
 {
   "id": "star-citizen",
   "name": "TACCO for Star Citizen",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "permissions": [
     "files"
   ],
   "pages": [
     "pages/copilot.json"
+  ],
+  "games": [
+    "StarCitizen.exe"
   ],
   "description": "Preview. Cockpit callouts from Star Citizen's telemetry: reads the running game on this computer once telemetry is on in user.cfg, records sessions, and replays them. Read-only. The game runs on Windows.",
   "credits": "Some ideas are adapted from ShipBit's open-source voice-assistant core (GPL-3.0). Telemetry layout from the sc-telemetry project's notes."
