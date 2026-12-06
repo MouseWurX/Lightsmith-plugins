@@ -8,7 +8,7 @@ installs a plugin only after every file matches the size and SHA-256 listed for 
 | Games | 1.0.0 | Word, number and board games with the assistant |
 | Adventure | 1.0.0 | A tabletop role-playing game with the assistant as game master |
 | Journey | 1.0.0 | A tile-map role-playing game (save, trophies and land preview in Lightsmith for now) |
-| Star Citizen co-pilot | 0.1.0 | Early preview: cockpit callouts from recorded telemetry sessions |
+| Star Citizen co-pilot | 0.2.0 | Early preview: cockpit callouts from recorded telemetry sessions; names the game for Gaming mode |
 
 Plugins carry data and settings, not code: each page file names a view that Lightsmith draws itself.
 
